@@ -24,3 +24,5 @@
 ** "0.16.0.b4":https://github.com/SkyEye-FAST/mcbe_zh_transl_history/wiki/0.16.0.b4
 ** "0.16.0.b5":https://github.com/SkyEye-FAST/mcbe_zh_transl_history/wiki/0.16.0.b5
 ** "0.16.0":https://github.com/SkyEye-FAST/mcbe_zh_transl_history/wiki/0.16.0
+* *1.0*
+** "0.17.0.1":https://github.com/SkyEye-FAST/mcbe_zh_transl_history/wiki/0.17.0.1
