@@ -6,7 +6,7 @@ This wiki aims to document the historical changes in the Simplified Chinese tran
 
 Only term changes are listed; lengthy text changes are omitted.
 
-## Current Status
+## Current status
 
 The translations for Minecraft: Bedrock Edition differ from those of the [Java Edition](https://zh.minecraft.wiki/w/Java_Edition). The latter is translated by volunteers on [Crowdin](https://minecraft.wiki/w/Crowdin), while the former is handled by an outsourced team hired by Microsoft. Despite the strong community involvement in the Java Edition's translation process, the Bedrock Edition translations suffer from frequent inaccuracies due to what appears to be a lack of responsibility on the part of the translators. As a result, Bedrock Edition contains many frustrating translation issues. Since [Minecraft Dungeons](https://minecraft.wiki/w/Minecraft_Dungeons) and [Minecraft Legends](https://minecraft.wiki/w/Minecraft_Legends) are also translated by this outsourced team, and [Minecraft Education](https://minecraft.wiki/w/Minecraft_Education) and [Minecraft Earth](https://zh.minecraft.wiki/w/Minecraft_Earth) are based on Bedrock Edition, these versions face the same problems.
 
