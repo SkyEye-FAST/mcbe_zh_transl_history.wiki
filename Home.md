@@ -2,18 +2,18 @@
 
 Welcome to the `mcbe_zh_transl_history` wiki!
 
-The purpose here is to record the historical changes regarding the Simplified Chinese translations of Minecraft: [Bedrock Edition](https://minecraft.wiki/w/Bedrock_Edition) (and previous Pocket Edition).
+This wiki aims to document the historical changes in the Simplified Chinese translations of Minecraft: [Bedrock Edition](https://minecraft.wiki/w/Bedrock_Edition) (including the former Pocket Edition).
 
-Only changes in terms are listed, long text ones are ignored.
+Only term changes are listed; lengthy text changes are omitted.
 
-## Status quo
+## Current Status
 
-Minecraft: Bedrock Edition translations differ from [Java Edition](https://zh.minecraft.wiki/w/Java_Edition), the latter being translated by volunteers on [Crowdin](https://minecraft.wiki/w/Crowdin), while the former is translated by an outsourced team hired by Microsoft. However, Java Edition's translation process has a good community engagement mechanism, while Bedrock Edition's translation is done by irresponsible translators. Therefore, Bedrock Edition has many annoying translations. Since [Minecraft Dungeons](https://minecraft.wiki/w/Minecraft_Dungeons) and [Minecraft Legends](https://minecraft.wiki/w/Minecraft_Legends) are also translated by this outsourced team, and [Minecraft Education](https://minecraft.wiki/w/Minecraft_Education) and [Minecraft Earth](https://zh.minecraft.wiki/w/Minecraft_Earth) are based on Bedrock Edition, these versions have the same problems.
+The translations for Minecraft: Bedrock Edition differ from those of the [Java Edition](https://zh.minecraft.wiki/w/Java_Edition). The latter is translated by volunteers on [Crowdin](https://minecraft.wiki/w/Crowdin), while the former is handled by an outsourced team hired by Microsoft. Despite the strong community involvement in the Java Edition's translation process, the Bedrock Edition translations suffer from frequent inaccuracies due to what appears to be a lack of responsibility on the part of the translators. As a result, Bedrock Edition contains many frustrating translation issues. Since [Minecraft Dungeons](https://minecraft.wiki/w/Minecraft_Dungeons) and [Minecraft Legends](https://minecraft.wiki/w/Minecraft_Legends) are also translated by this outsourced team, and [Minecraft Education](https://minecraft.wiki/w/Minecraft_Education) and [Minecraft Earth](https://zh.minecraft.wiki/w/Minecraft_Earth) are based on Bedrock Edition, these versions face the same problems.
 
-According to Mojang, the translation process for Bedrock Edition is difficult to change. The Chinese Minecraft Wiki management team, as the group maintaining the Simplified Chinese translations for Minecraft, along with many other translators and proofreaders on Crowdin, has been advocating for a resolution to this issue for years.
+According to Mojang, it is difficult to change the translation process for Bedrock Edition. The Chinese Minecraft Wiki management team, along with many other translators and proofreaders on Crowdin, has been advocating for a solution to this issue for years.
 
-Although Microsoft released a survey about improving the translation for the Bedrock Edition after the release of [Bedrock Edition 1.16.200](https://minecraft.wiki/w/Bedrock_Edition_1.16.200) and corrected some erroneous translations in subsequent updates, the translations of new content are still riddled with mistakes, and thus, the issue has not been substantively resolved, and Microsoft has not taken any further steps since then.
+After the release of [Bedrock Edition 1.16.200](https://minecraft.wiki/w/Bedrock_Edition_1.16.200), Microsoft conducted a survey about improving translations and corrected some errors in subsequent updates. However, the translations for new content continue to be error-prone, and the issue remains largely unresolved. Since then, Microsoft has not taken any further steps.
 
-Due to the lack of response to related issue in the [Bug Tracker (Mojira)](https://minecraft.wiki/w/Bug_Tracker), [@Ff98sha](https://github.com/ff98sha) has reorganized an issue [MCPE-61166](https://bugs.mojang.com/browse/MCPE-61166) for Simplified Chinese, hoping that Mojang will modify the Bedrock Edition translation process for all languages. This issue has already received over 200 votes.
+In response to the lack of action on related issues reported in the [Bug Tracker (Mojira)](https://minecraft.wiki/w/Bug_Tracker), [@Ff98sha](https://github.com/ff98sha) reorganized issue [MCPE-61166](https://bugs.mojang.com/browse/MCPE-61166) concerning the Simplified Chinese translations, hoping that Mojang will improve the translation process for all languages in Bedrock Edition. This issue has already received over 200 votes.
 
-See [MCW:ST/B](https://zh.minecraft.wiki/w/MCW:ST/B) for more information.
+For more information, see [MCW:ST/B](https://zh.minecraft.wiki/w/MCW:ST/B).
